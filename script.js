@@ -41,8 +41,8 @@ const CONFIG = {
             'Selalu di hatiku', 'Rindu kamu 🌙', 'Forever Yours']
   },
   tracks: [                           // Tahap 2: t = judul, m = artis, src = audio, img = cover (3-8 lagu)
-    { t: 'Kota Ini Tak Sama Tanpamu', m: 'Untukmu ♡',  src: 'kota.m4a',   img: 'kota.jpg' },
-    { t: 'Kita Lewati Berdua',        m: 'Untukmu ♡',  src: 'kita.m4a',   img: 'kita.jpg' },
+    { t: 'Kota Ini Tak Sama Tanpamu', m: 'Nadhif Basalamah',  src: 'kota.m4a',   img: 'kota.jpg' },
+    { t: 'Kita Lewati Berdua',        m: 'Overnight',  src: 'kita.m4a',   img: 'kita.jpg' },
     { t: 'Sedia Aku Sebelum Hujan',   m: 'Idgitaf',    src: 'sedia.m4a',  img: 'sedia.jpg' },
     { t: 'Komang',                    m: 'Raim Laode', src: 'komang.m4a', img: 'komang.jpg' },
     { t: 'Kangen',                    m: 'Dewa 19',    src: 'kangen.m4a', img: 'kangen.jpg' }
